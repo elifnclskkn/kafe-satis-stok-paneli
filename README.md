@@ -61,17 +61,6 @@ Veri modeli:
 { id: 1897, productId: 6, qty: 2, price: 135, cost: 45, date: 1765000000000 }
 ```
 
-<!--
-## Neler öğrendim?
-
-Burayı kendin doldur, sonra bu bölümün başındaki ve sonundaki yorum işaretlerini sil.
-Örneğin: ilk zorlandığın şey neydi, nasıl çözdün, hangi kısmı yaparken en çok keyif aldın?
-Mülakatta en çok buradan soru gelir.
-
-- ...
-- ...
--->
-
 ## Sırada ne var?
 
 - [ ] Aynı anda birden fazla ürün satılabilen sepet ve fiş yazdırma
